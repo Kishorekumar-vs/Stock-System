@@ -1,0 +1,133 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(white, rgb(201, 155, 201));
+  font-family: Arial, sans-serif;
+  color: rgb(7, 6, 6);
+  padding: 20px;
+}
+
+h1, h2 {
+  text-align: center;
+}
+
+form {
+  background-color: rgba(255, 255, 255, 0.5);
+  padding: 20px;
+  border-radius: 10px;
+  max-width: 400px;
+  margin: auto;
+}
+
+label {
+  display: block;
+  margin-top: 10px;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border: none;
+  border-radius: 5px;
+}
+
+button {
+  margin-top: 15px;
+  padding: 10px;
+  width: 80%;
+  margin-left: 10%;
+  border: none;
+  border-radius: 5px;
+  background-color: #fff;
+  color: #110e0e;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background-color: rgba(156, 152, 152, 0.1);
+}
+
+table {
+  width: 100%;
+  margin-top: 20px;
+  background-color: white;
+  color: black;
+  border-collapse: collapse;
+  overflow-x: auto;
+}
+
+th,
+td {
+  padding: 10px;
+  border: 1px solid #ddd;
+  text-align: center;
+}
+
+.dashboard {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 1.5em;
+}
+
+/* -------------------------------
+   Responsive Design Starts Here
+--------------------------------- */
+
+@media (max-width: 768px) {
+
+
+  body{
+    height: 100vh;
+  }
+
+
+  form {
+    width: 90%;
+    padding: 15px;
+  }
+
+  button {
+    width: 100%;
+    margin-left: 0;
+  }
+
+  table {
+    font-size: 0.9em;
+  }
+}
+
+@media (max-width: 480px) {
+
+  
+  body{
+    height: 100vh;
+  }
+
+
+  h1, h2 {
+    font-size: 1.5em;
+  }
+
+  form {
+    width: 95%;
+  }
+
+  input,
+  textarea {
+    font-size: 1em;
+  }
+
+  table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+}
